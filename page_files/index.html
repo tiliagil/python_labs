@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<!-- saved from url=(0100)https://kinoteatr.ru/application/views/special_banners/ochen-skazochnye-dela/desktop_left/index.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="authoring-tool" content="Adobe_Animate_CC">
+<title>index</title>
+<!-- write your code here -->
+
+<script>
+
+function pushCloseBannerBtn(banner_click = false){
+	console.log('closing banner ochen-skazochnye-dela');
+	window.top.postMessage("ochen-skazochnye-dela_banner_click_closed");
+	if(banner_click) window.open('/film/ochen-skazochnye-dela-2/?erid=2VfnxxZMeTo&utm_source=kinoteatr&utm_medium=banner&utm_campaign=ochen-skazochnye-dela-desktop', '_blank', "noopener,noreferrer");
+};
+
+function onEndedVideo(){
+	window.top.postMessage("ochen-skazochnye-dela_banner_ended");
+}
+
+</script>
+<style>
+	#btn_close_img{
+		position: absolute;
+		width: 34px;
+/* 		right: calc(100vw - 800px/2 - 350px); */
+		left: 310px;
+		top: 10px;
+		z-index: 100000;
+/* 		opacity: 0; */
+	}
+
+/*	@media (max-width: 900px) {
+		#btn_close_img {
+			right: 100px;
+			top: 50px;
+		}
+	}*/
+
+
+</style>
+</head>
+<body style="margin:0; padding: 0;">
+	<a id="btn_close" href="https://kinoteatr.ru/application/views/special_banners/ochen-skazochnye-dela/desktop_left/index.html#" onclick="javascript: pushCloseBannerBtn();">
+		<img id="btn_close_img" src="./close.svg" style="">
+	</a>
+	<a rel="noopener noreferrer" href="javascript: void(0);" onclick="javascript: pushCloseBannerBtn(true)">
+		<div id="animation_container" style="background-color:transparent;">
+			<video width="100%" id="cvid" autoplay="" loop="" muted="" playsinline="" onended="javascript: onEndedVideo()">
+				<source src="video.mov" type="video/mp4; codecs=hvc1">
+				<source src="video.webm" type="video/webm">
+			</video>
+		</div>
+	</a>
+
+
+</body></html>

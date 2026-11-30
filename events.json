@@ -1,0 +1,152 @@
+{
+  "events": [
+    {
+      "title": "Дедмобиль",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 24.0,
+      "price_max": 24.0,
+      "age_limit": "16+"
+    },
+    {
+      "title": "УВИДЕТЬ ВСЁ",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 7.5,
+      "price_max": 7.5,
+      "age_limit": "16+"
+    },
+    {
+      "title": "Колотун и волшебное королевство",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 20.0,
+      "price_max": 20.0,
+      "age_limit": "6+"
+    },
+    {
+      "title": "Рокки - это я",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 7.6,
+      "price_max": 32.0,
+      "age_limit": "16+"
+    },
+    {
+      "title": "Скрудж (Эбенезер)",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 7.4,
+      "price_max": 46.0,
+      "age_limit": "16+"
+    },
+    {
+      "title": "Голодные игры: Рассвет Жатвы",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 6.5,
+      "price_max": 6.5,
+      "age_limit": "16+"
+    },
+    {
+      "title": "ДВОРНЯШКА",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 40.0,
+      "price_max": 40.0,
+      "age_limit": "6+"
+    },
+    {
+      "title": "Плетёный муж",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 7.7,
+      "price_max": 26.0,
+      "age_limit": "18+"
+    },
+    {
+      "title": "Приключения пингвиненка",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 6.5,
+      "price_max": 6.5,
+      "age_limit": "6+"
+    },
+    {
+      "title": "Рождение империи",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 7.5,
+      "price_max": 7.9,
+      "age_limit": "16+"
+    },
+    {
+      "title": "Годзилла: Минус ноль",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 4.0,
+      "price_max": 4.0,
+      "age_limit": "16+"
+    },
+    {
+      "title": "Психопатка",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 6.2,
+      "price_max": 8.5,
+      "age_limit": "18+"
+    },
+    {
+      "title": "Турбозавры. Суперфильм",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 34.0,
+      "price_max": 34.0,
+      "age_limit": "Не указано"
+    },
+    {
+      "title": "Ведьмин лес",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 23.0,
+      "price_max": 23.0,
+      "age_limit": "16+"
+    },
+    {
+      "title": "Чудо-Юдо",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 7.7,
+      "price_max": 8.0,
+      "age_limit": "6+"
+    },
+    {
+      "title": "Беларуская азбука",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 0.5,
+      "price_max": 0.5,
+      "age_limit": "Не указано"
+    },
+    {
+      "title": "Мазерати",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 24.0,
+      "price_max": 24.0,
+      "age_limit": "16+"
+    }
+  ],
+  "summary": {
+    "count": 17,
+    "min_price": 0.5,
+    "max_price": 40.0,
+    "avg_price": 13.77,
+    "busiest_place": "Кинотеатры Гомеля",
+    "busiest_place_events": 17,
+    "most_expensive_event": "Скрудж (Эбенезер)",
+    "most_expensive_price": 46.0,
+    "cheapest_event": "Беларуская азбука",
+    "cheapest_price": 0.5
+  }
+}

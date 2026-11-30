@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64" height="64" viewBox="0 0 64 64">
+    <defs>
+        <circle id="a" cx="24" cy="24" r="24"/>
+        <circle id="c" cx="24" cy="24" r="24"/>
+    </defs>
+    <g fill="none" fill-rule="evenodd">
+        <g transform="translate(8 8)">
+            <mask id="b" fill="#fff">
+                <use xlink:href="#a"/>
+            </mask>
+            <use fill="#C6CAD8" xlink:href="#a"/>
+            <circle cx="24" cy="48" r="18" fill="#FFF" mask="url(#b)"/>
+            <circle cx="24" cy="18" r="9" fill="#FFF" mask="url(#b)"/>
+            <use stroke="#C6CAD8" stroke-width="3" xlink:href="#c"/>
+        </g>
+        <g transform="translate(40)">
+            <circle cx="12" cy="12" r="11.52" fill="#093"/>
+            <path fill="#FFF" fill-rule="nonzero" d="M9.836 17.76a.704.704 0 0 1-.5-.207L5.007 13.22a.707.707 0 1 1 1-1l3.829 3.832 8.158-8.165a.707.707 0 0 1 1 1l-8.659 8.666a.705.705 0 0 1-.5.207z"/>
+        </g>
+    </g>
+</svg>
