@@ -1,6 +1,14 @@
 {
   "events": [
     {
+      "title": "Голодные игры: Рассвет Жатвы",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 6.5,
+      "price_max": 7.6,
+      "age_limit": "16+"
+    },
+    {
       "title": "УВИДЕТЬ ВСЁ",
       "datetime": "Не указано",
       "place": "Кинотеатры Гомеля",
@@ -25,18 +33,10 @@
       "age_limit": "16+"
     },
     {
-      "title": "Голодные игры: Рассвет Жатвы",
-      "datetime": "Не указано",
-      "place": "Кинотеатры Гомеля",
-      "price_min": 6.5,
-      "price_max": 6.5,
-      "age_limit": "16+"
-    },
-    {
       "title": "Ведьмин лес",
       "datetime": "Не указано",
       "place": "Кинотеатры Гомеля",
-      "price_min": 8.2,
+      "price_min": 8.4,
       "price_max": 40.0,
       "age_limit": "16+"
     },
@@ -105,6 +105,22 @@
       "age_limit": "18+"
     },
     {
+      "title": "Турбозавры. Суперфильм",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 7.1,
+      "price_max": 34.0,
+      "age_limit": "Не указано"
+    },
+    {
+      "title": "Сумерки. Сага. Рассвет: Часть 1",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 8.0,
+      "price_max": 8.0,
+      "age_limit": "12+"
+    },
+    {
       "title": "НЕИЗВЕСТНЫЙ АБОНЕНТ",
       "datetime": "Не указано",
       "place": "Кинотеатры Гомеля",
@@ -114,12 +130,12 @@
     }
   ],
   "summary": {
-    "count": 14,
+    "count": 16,
     "min_price": 1.5,
     "max_price": 35.0,
-    "avg_price": 12.61,
+    "avg_price": 11.99,
     "busiest_place": "Кинотеатры Гомеля",
-    "busiest_place_events": 14,
+    "busiest_place_events": 16,
     "most_expensive_event": "Скрудж (Эбенезер)",
     "most_expensive_price": 46.0,
     "cheapest_event": "НЕИЗВЕСТНЫЙ АБОНЕНТ",
