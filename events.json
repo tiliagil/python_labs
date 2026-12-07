@@ -1,0 +1,128 @@
+{
+  "events": [
+    {
+      "title": "УВИДЕТЬ ВСЁ",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 7.5,
+      "price_max": 7.5,
+      "age_limit": "16+"
+    },
+    {
+      "title": "Рокки - это я",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 7.6,
+      "price_max": 32.0,
+      "age_limit": "16+"
+    },
+    {
+      "title": "Скрудж (Эбенезер)",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 7.4,
+      "price_max": 46.0,
+      "age_limit": "16+"
+    },
+    {
+      "title": "Голодные игры: Рассвет Жатвы",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 6.5,
+      "price_max": 6.5,
+      "age_limit": "16+"
+    },
+    {
+      "title": "Ведьмин лес",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 8.2,
+      "price_max": 40.0,
+      "age_limit": "16+"
+    },
+    {
+      "title": "Мазерати",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 6.0,
+      "price_max": 6.0,
+      "age_limit": "16+"
+    },
+    {
+      "title": "ДВОРНЯШКА",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 34.0,
+      "price_max": 34.0,
+      "age_limit": "6+"
+    },
+    {
+      "title": "Сказочные выходные",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 35.0,
+      "price_max": 35.0,
+      "age_limit": "6+"
+    },
+    {
+      "title": "Плетёный муж",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 7.7,
+      "price_max": 20.0,
+      "age_limit": "18+"
+    },
+    {
+      "title": "Ёлки 13",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 25.0,
+      "price_max": 25.0,
+      "age_limit": "12+"
+    },
+    {
+      "title": "КАК ОГРАБИТЬ БАНК",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 5.0,
+      "price_max": 6.1,
+      "age_limit": "18+"
+    },
+    {
+      "title": "Дива",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 19.0,
+      "price_max": 19.0,
+      "age_limit": "16+"
+    },
+    {
+      "title": "Психопатка",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 6.2,
+      "price_max": 8.5,
+      "age_limit": "18+"
+    },
+    {
+      "title": "НЕИЗВЕСТНЫЙ АБОНЕНТ",
+      "datetime": "Не указано",
+      "place": "Кинотеатры Гомеля",
+      "price_min": 1.5,
+      "price_max": 1.5,
+      "age_limit": "12+"
+    }
+  ],
+  "summary": {
+    "count": 14,
+    "min_price": 1.5,
+    "max_price": 35.0,
+    "avg_price": 12.61,
+    "busiest_place": "Кинотеатры Гомеля",
+    "busiest_place_events": 14,
+    "most_expensive_event": "Скрудж (Эбенезер)",
+    "most_expensive_price": 46.0,
+    "cheapest_event": "НЕИЗВЕСТНЫЙ АБОНЕНТ",
+    "cheapest_price": 1.5
+  }
+}
